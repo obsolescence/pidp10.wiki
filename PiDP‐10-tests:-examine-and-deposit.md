@@ -5,7 +5,7 @@ Start the emulator.
 ### Program data
 Put "DATAO PI,0" in data switches.  
 Push XCT.  
-⟹ PROGRAM DATA should turn on.
+⟹ PROGRAM DATA should turn on.  
 ⟹ MEMORY DATA should turn off.  
 
 ### Deposit this
@@ -13,7 +13,7 @@ Put 1234 in address switches.
 Put 111111 in data switches.  
 Push DEPOSIT THIS.  
 ⟹ Address lights should show 1234.  
-⟹ Memory indicators should show 111111.
+⟹ Memory indicators should show 111111.  
 ⟹ MEMORY DATA should turn on.  
 ⟹ PROGRAM DATA should turn off.
 
