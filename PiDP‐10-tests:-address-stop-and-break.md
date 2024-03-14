@@ -15,31 +15,50 @@ d 1002 JRST 1000
 Enter 1000 in address switches.  
 Push START.  
 ⟹ Program should start running.  
-⟹ RUN light should be on.
+⟹ RUN light should be on.  
 Enter 2000 in address switches.  
 Push ADR STOP.  
+Push ADDRESS CONDITION - INST FETCH and ADDRESS CONDITION - WRITE.  
+⟹ Program should keep running.  
+Release ADDRESS CONDITION - INST FETCH and ADDRESS CONDITION - WRITE.  
 Push ADDRESS CONDITION - DATA FETCH.  
 ⟹ Program should turn running.  
 ⟹ RUN light should turn off.  
 ⟹ MEMORY STOP light should turn on.  
 Release ADDRESS CONDITION - DATA FETCH.  
 Push CONT.
+⟹ Program should resume.  
+⟹ RUN light should turn on.  
+⟹ MEMORY STOP light should turn off.  
 
 ### Address stop at write
 Enter 4000 in address switches.  
 Push ADR STOP.  
+Push ADDRESS CONDITION - INST FETCH and ADDRESS CONDITION - DATA FETCH.  
+⟹ Program should keep running.  
+Release ADDRESS CONDITION - INST FETCH and ADDRESS CONDITION - DATA FETCH.  
 Push ADDRESS CONDITION - WRITE.  
 ⟹ Program should turn running.  
 ⟹ RUN light should turn off.  
 ⟹ MEMORY STOP light should turn on.  
 Release ADDRESS CONDITION - WRITE.  
 Push CONT.
+⟹ Program should resume.  
+⟹ RUN light should turn on.  
+⟹ MEMORY STOP light should turn off.  
 
 ### Address stop at instruction fetch
 Enter 1000 in address switches.  
 Push ADR STOP.  
+Push ADDRESS CONDITION - WRITE and ADDRESS CONDITION - DATA FETCH.  
+⟹ Program should keep running.  
+Release ADDRESS CONDITION - WRITE and ADDRESS CONDITION - DATA FETCH.  
 Push ADDRESS CONDITION - INST FETCH.  
 ⟹ Program should turn running.  
 ⟹ RUN light should turn off.  
 ⟹ MEMORY STOP light should turn on.  
 Release ADDRESS CONDITION - INST FETCH.  
+Push CONT.
+⟹ Program should resume.  
+⟹ RUN light should turn on.  
+⟹ MEMORY STOP light should turn off.  
