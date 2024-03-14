@@ -1,3 +1,6 @@
+
+![Program control switches](https://github.com/obsolescence/pidp10/assets/775050/63222b89-eb1d-4730-b8b3-00b33a2b3bb5)
+
 Sample program:
 ```
 d 1000 MOVEI 1,777
