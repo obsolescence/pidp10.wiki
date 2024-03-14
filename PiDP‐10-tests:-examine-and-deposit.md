@@ -3,7 +3,7 @@ Put all switches in the up (off) position.
 Start the emulator.
 
 ### Program data
-Put "DATAO PI,0" in data switches.  
+Put 700540000000 (DATAO PI,0) in data switches.  
 Push XCT.  
 ⟹ PROGRAM DATA should turn on.  
 ⟹ MEMORY DATA should turn off.  
