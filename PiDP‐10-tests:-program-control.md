@@ -10,6 +10,11 @@ d 1006 CONO 0,1000
 d 1007 JRST 1001
 ```
 
+### Preparation
+Put all switches in the up (off) position.  
+Start the emulator.  
+Enter the test program.
+
 ### Starting
 Enter start address in address switches.  
 Push START.  
