@@ -25,6 +25,7 @@ Push ADDRESS CONDITION - DATA FETCH.
 ⟹ Program should turn running.  
 ⟹ RUN light should turn off.  
 ⟹ MEMORY STOP light should turn on.  
+⟹ Address lights should read 2000.  
 Release ADDRESS CONDITION - DATA FETCH.  
 Push CONT.
 ⟹ Program should resume.  
@@ -41,6 +42,7 @@ Push ADDRESS CONDITION - WRITE.
 ⟹ Program should turn running.  
 ⟹ RUN light should turn off.  
 ⟹ MEMORY STOP light should turn on.  
+⟹ Address lights should read 4000.  
 Release ADDRESS CONDITION - WRITE.  
 Push CONT.
 ⟹ Program should resume.  
@@ -57,6 +59,7 @@ Push ADDRESS CONDITION - INST FETCH.
 ⟹ Program should turn running.  
 ⟹ RUN light should turn off.  
 ⟹ MEMORY STOP light should turn on.  
+⟹ Address lights should read 1000.  
 Release ADDRESS CONDITION - INST FETCH.  
 Push CONT.
 ⟹ Program should resume.  
