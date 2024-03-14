@@ -1,3 +1,5 @@
+![Examine and deposit switches](https://github.com/obsolescence/pidp10/assets/775050/330bc4c7-7ce7-42c4-a0a3-718918cea9f4)
+
 ### Preparation
 Put all switches in the up (off) position.  
 Start the emulator.
