@@ -1,5 +1,4 @@
-
-![Program control switches](https://github.com/obsolescence/pidp10/assets/775050/63222b89-eb1d-4730-b8b3-00b33a2b3bb5)
+![...](https://github.com/obsolescence/pidp10/assets/775050/3bdf731b-1365-4d99-b34e-c6b6f4d54a3d) ![Program control switches](https://github.com/obsolescence/pidp10/assets/775050/63222b89-eb1d-4730-b8b3-00b33a2b3bb5)
 
 Sample program:
 ```
