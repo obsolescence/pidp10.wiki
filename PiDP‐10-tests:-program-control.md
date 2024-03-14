@@ -47,20 +47,18 @@ Push CONT.
 ⟹ Program should execute one instruction.  
 ⟹ RUN light should remain off.  
 Release STOP.  
-Push CONT.
-⟹ Program should continue where it left off.  
-⟹ RUN light should turn on.
-Push SING INST.
+
+### Stepping with repeat
 ⟹ Program should stop.  
 ⟹ RUN light should turn off.  
 Push REPT.  
 Hold down CONT.  
 ⟹ Program should run slowly.  
+Release CONT.  
+⟹ Program should stop.  
 Release REPT.
 
 ### Start with SING INST
-Push STOP.  
-Push SING INST.  
 Push START.  
 ⟹ Program should execute one instruction at the beginning.  
 ⟹ RUN light should remain off.
