@@ -18,7 +18,7 @@ Start the emulator.
 Enter the test program.
 
 ### Starting
-Enter start address in address switches.  
+Enter 1000 in address switches.  
 Push START.  
 ⟹ Program should start running.  
 ⟹ RUN light should be on.
@@ -38,7 +38,7 @@ Push START.
 Push STOP.  
 ⟹ RUN light should turn off.  
 Push CONT.  
-⟹ Program should continue where it left off.  
+⟹ Program should resume where it left off.  
 ⟹ RUN light should turn on.
 
 ### Single stepping
@@ -51,8 +51,7 @@ Push CONT.
 Release STOP.  
 
 ### Stepping with repeat
-⟹ Program should stop.  
-⟹ RUN light should turn off.  
+With SING INST still in the down position.  
 Push REPT.  
 Hold down CONT.  
 ⟹ Program should run slowly.  
@@ -61,6 +60,7 @@ Release CONT.
 Release REPT.
 
 ### Start with SING INST
+With SING INST still in the down position.  
 Push START.  
 ⟹ Program should execute one instruction at the beginning.  
 ⟹ RUN light should remain off.
