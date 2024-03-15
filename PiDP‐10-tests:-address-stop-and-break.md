@@ -22,7 +22,7 @@ Push ADDRESS CONDITION - INST FETCH and ADDRESS CONDITION - WRITE.
 ⟹ Program should keep running.  
 Release ADDRESS CONDITION - INST FETCH and ADDRESS CONDITION - WRITE.  
 Push ADDRESS CONDITION - DATA FETCH.  
-⟹ Program should turn running.  
+⟹ Program should stop running.  
 ⟹ RUN light should turn off.  
 ⟹ MEMORY STOP light should turn on.  
 ⟹ Address lights should read 2000.  
@@ -39,7 +39,7 @@ Push ADDRESS CONDITION - INST FETCH and ADDRESS CONDITION - DATA FETCH.
 ⟹ Program should keep running.  
 Release ADDRESS CONDITION - INST FETCH and ADDRESS CONDITION - DATA FETCH.  
 Push ADDRESS CONDITION - WRITE.  
-⟹ Program should turn running.  
+⟹ Program should stop running.  
 ⟹ RUN light should turn off.  
 ⟹ MEMORY STOP light should turn on.  
 ⟹ Address lights should read 4000.  
@@ -56,7 +56,7 @@ Push ADDRESS CONDITION - WRITE and ADDRESS CONDITION - DATA FETCH.
 ⟹ Program should keep running.  
 Release ADDRESS CONDITION - WRITE and ADDRESS CONDITION - DATA FETCH.  
 Push ADDRESS CONDITION - INST FETCH.  
-⟹ Program should turn running.  
+⟹ Program should stop running.  
 ⟹ RUN light should turn off.  
 ⟹ MEMORY STOP light should turn on.  
 ⟹ Address lights should read 1000.  
