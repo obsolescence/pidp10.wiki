@@ -4,3 +4,12 @@ SHFT CNTR MAINT
 FM ENB  
 REPT BYP  
 MI PROG DIS  
+
+## Without a maintenance panel
+
+The PAR STOP switch is used to access maintenance panel function.
+
+---
+
+## With a maintenance panel
+
