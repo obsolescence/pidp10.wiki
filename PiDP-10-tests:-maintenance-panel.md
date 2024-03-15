@@ -7,7 +7,7 @@ MI PROG DIS
 
 ## Without a maintenance panel
 
-The PAR STOP switch is used to access maintenance panel function.
+The PAR STOP switch is used to access maintenance panel functions.
 
 <!--
 MEMORY ADDRESS lights: 27-35 is read in device, 25 is MI DISABLE, 20-23 is repetition rate.
