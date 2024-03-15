@@ -10,6 +10,7 @@ d 1004 TRNN 2,1000
 d 1005 JRST 1003
 d 1006 CONO 0,1000
 d 1007 JRST 1001
+d 1234 JRST 4,
 ```
 
 ### Preparation
@@ -78,4 +79,9 @@ Push START.
 Put 254000001234 (JRST 1234) in data switches.  
 Push XCT.  
 ⟹ PROGRAM COUNTER lights should show 1234.  
+⟹ RUN light should remain off.  
+
+### Halt
+Push CONT.  
+⟹ PROGRAM STOP should turn on.  
 ⟹ RUN light should remain off.  
