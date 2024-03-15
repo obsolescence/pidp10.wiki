@@ -73,3 +73,9 @@ With SING INST still in the down position.
 Push START.  
 ⟹ Program should execute one instruction at the beginning.  
 ⟹ RUN light should remain off.
+
+### Execute
+Put 254000001234 (JRST 1234) in data switches.  
+Push XCT.  
+⟹ PROGRAM COUNTER lights should show 1234.  
+⟹ RUN light should remain off.  
