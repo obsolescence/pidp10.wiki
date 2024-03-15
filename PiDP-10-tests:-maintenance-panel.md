@@ -9,6 +9,14 @@ MI PROG DIS
 
 The PAR STOP switch is used to access maintenance panel function.
 
+<!--
+MEMORY ADDRESS lights: 27-35 is read in device, 25 is MI DISABLE, 20-23 is repetition rate.
+EXAMINE THIS to take repetition rate from address switches.
+STOP to power off.
+CONT to toggle MI PROG DIS.
+READ IN to enter READ IN DEVICE.
+-->
+
 ---
 
 ## With a maintenance panel
