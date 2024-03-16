@@ -49,7 +49,7 @@ Push SING INST.
 Push CONT.  
 ⟹ Program should execute one instruction.  
 ⟹ RUN light should remain off.  
-Release STOP.  
+Release SING INST.  
 
 Push CONT.  
 ⟹ Program should resume where it left off.  
