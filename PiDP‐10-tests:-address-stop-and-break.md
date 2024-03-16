@@ -88,20 +88,19 @@ Release ADDRESS CONDITION - INST FETCH and ADDRESS CONDITION - WRITE.
 Push ADDRESS CONDITION - DATA FETCH.  
 ⟹ Program should keep running.  
 ⟹ PROGRAM COUNTER should read 42.  
-⟹ IOB PI REQUEST 1 should be on, 2-7 should be off.  
-⟹ PI IN PROGRESS 1 should be on, 2-7 should be off.  
+⟹ IOB PI REQUEST 1 should turn on, 2-7 should be off.  
+⟹ PI IN PROGRESS 1 should turn on, 2-7 should be off.  
 Release ADDRESS CONDITION - DATA FETCH.  
 
 ### Address break at write
 Push STOP.  
 ⟹ Program should stop running.  
 Enter 1000 in address switches.  
-Push RESET.  
-⟹ PI IN PROGRESS, PI ACTIVE, and IOB PI REQUEST should all turn off.  
 Push START.  
 ⟹ Program should start running.  
 ⟹ RUN light should be on.  
 ⟹ PI ON light should be on.  
+⟹ PI IN PROGRESS and IOB PI REQUEST should all turn off.  
 ⟹ PI ACTIVE 1 should be on, 2-7 should be off.  
 Enter 4000 in address switches.  
 Push ADR BREAK.  
@@ -116,13 +115,12 @@ Release ADDRESS CONDITION - WRITE.
 ### Address break at instruction fetch
 Push STOP.  
 ⟹ Program should stop running.  
-Push RESET.  
-⟹ PI IN PROGRESS, PI ACTIVE, and IOB PI REQUEST should all turn off.  
 Enter 1000 in address switches.  
 Push START.  
 ⟹ Program should start running.  
 ⟹ RUN light should be on.  
 ⟹ PI ON light should be on.  
+⟹ PI IN PROGRESS and IOB PI REQUEST should all turn off.  
 ⟹ PI ACTIVE 1 should be on, 2-7 should be off.  
 Push ADR BREAK.  
 Push ADDRESS CONDITION - WRITE and ADDRESS CONDITION - DATA FETCH.  
