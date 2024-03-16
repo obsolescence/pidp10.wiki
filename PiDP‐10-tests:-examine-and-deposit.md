@@ -1,3 +1,7 @@
+The examine and deposit switches are used to view or change the state of memory locations.  The examine/deposit this switches take the address from the address switches, and the examine/deposit this take the address from the memory address register, and incremented by one before use.
+
+The data is displayed in the memory indicator lights.  These can also display data under software control.  The small triangular PROGRAM DATA and MEMORY data lights indicate which function is currently active.
+
 ![Examine and deposit switches](https://github.com/obsolescence/pidp10/assets/775050/330bc4c7-7ce7-42c4-a0a3-718918cea9f4)
 
 ### Preparation
