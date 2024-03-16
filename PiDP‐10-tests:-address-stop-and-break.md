@@ -1,6 +1,6 @@
 These switches prove a way to set breakpoints.  The breakpoint address is taken from the address switches, and the type of breakpoint - read, write, or execute - is taken from the address condition switches.
 
-A stop means the processor will halt immediately when the breakpoint contitions are met, and then a human operator can examine the machine state through the panel.  A break means an interrupt will be raised, and then software can handle the breakpoint.
+A stop means the processor will halt immediately when the breakpoint contitions are met, and then an operator can examine the machine state through the panel.  A break means an interrupt will be raised, and then software can handle the breakpoint.
 
 ![Address stop and break switches](https://github.com/obsolescence/pidp10/assets/775050/29f8d2e3-bdd3-4cce-b6a8-20c0118246bd)
 
